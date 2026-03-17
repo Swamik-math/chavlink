@@ -37,8 +37,7 @@ const setupSocketIO = (io) => {
   return io;
 };
 
-const getIO = () => {
-  return ioInstance;
+
 };
 
 module.exports = { setupSocketIO, getIO };
